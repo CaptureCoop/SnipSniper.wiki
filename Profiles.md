@@ -6,7 +6,7 @@ Each profile is saved as its own text file, following the naming scheme of defau
 
 Through right clicking a profile you can view its options, the most important one beeing "Config". With that you can set some vital settings.
 
-![](https://github.com/SvenWollinger/SnipSniper/blob/master/wiki/img/right-click-menu.png)
+![](https://i.imgur.com/FAGgLV8.png)
 
 More power however can be achieved by editing the profile txt file, which offers alot more options.
 
